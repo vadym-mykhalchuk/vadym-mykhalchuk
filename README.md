@@ -17,10 +17,10 @@ Full-stack developer from Rivne, Ukraine. I build web apps with **React, TypeScr
 
 ## Tech
 
-**Web:** React · TypeScript · Next.js · Vite · Tailwind CSS
-**Back end and data:** Node.js · Express · PostgreSQL · Supabase · SQLite · .NET · PHP / Symfony
-**Mobile:** Kotlin · Android · AndroidX
-**Tools:** Git · Docker · GitHub Actions · Linux · Python
+- **Web:** React · TypeScript · Next.js · Vite · Tailwind CSS
+- **Back end and data:** Node.js · Express · PostgreSQL · Supabase · SQLite · .NET · PHP / Symfony
+- **Mobile:** Kotlin · Android · AndroidX
+- **Tools:** Git · Docker · GitHub Actions · Linux · Python
 
 ## Contact
 
