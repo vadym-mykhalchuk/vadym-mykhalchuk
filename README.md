@@ -10,7 +10,7 @@ Full-stack developer from Rivne, Ukraine. I build web apps with **React, TypeScr
 
 | Project | What it is | Stack |
 |---|---|---|
-| [NextGoal](https://github.com/vadym-mykhalchuk/nextgoal) | Android savings app: goals, progress, Firebase backup | Kotlin, Android, Firebase |
+| [NextGoal](https://github.com/vadym-mykhalchuk/nextgoal) | Android savings app: goals, contributions chart, reminders, works offline | Kotlin, AndroidX, Robolectric |
 | [Car Rental System](https://github.com/vadym-mykhalchuk/car-rental-system) | Rental management: web app, desktop client and REST API on one database | .NET 8, React 19, PostgreSQL, WPF |
 | [FitManager](https://github.com/vadym-mykhalchuk/fitmanager) | Fitness club admin system: athletes, bookings, memberships, payments | React 19, Express, TypeScript, SQLite |
 | [Voter Assistant](https://github.com/vadym-mykhalchuk/cvk-assistant) · [demo](https://vadym-mykhalchuk.github.io/cvk-assistant/) | Accessible voter guide: eligibility check, polling station map, checklist | JavaScript, Vite, Leaflet, Chart.js |
@@ -19,7 +19,7 @@ Full-stack developer from Rivne, Ukraine. I build web apps with **React, TypeScr
 
 **Web:** React · TypeScript · Next.js · Vite · Tailwind CSS
 **Back end and data:** Node.js · Express · PostgreSQL · Supabase · SQLite · .NET · PHP / Symfony
-**Mobile:** Kotlin · Android · Firebase
+**Mobile:** Kotlin · Android · AndroidX
 **Tools:** Git · Docker · GitHub Actions · Linux · Python
 
 ## Contact
