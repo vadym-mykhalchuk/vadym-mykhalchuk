@@ -5,6 +5,7 @@ Full-stack developer from Rivne, Ukraine. I build web apps with **React, TypeScr
 - 💼 Freelance (May–Sep 2026): built a charging-slot booking app for an EV rental business, used by ~100 drivers (client code, private)
 - 🏆 NextGoal: Brain Boost nomination at MetLife Award 2026, 3rd place at Junior EXPO 2026
 - 🎓 Applied mathematics student, Rivne
+- 📜 MongoDB Node.js Developer Path, MongoDB University (Dec 2026)
 
 ## Featured projects
 
@@ -18,7 +19,7 @@ Full-stack developer from Rivne, Ukraine. I build web apps with **React, TypeScr
 ## Tech
 
 - **Web:** React · TypeScript · Next.js · Vite · Tailwind CSS
-- **Back end and data:** Node.js · Express · PostgreSQL · Supabase · SQLite · .NET · PHP / Symfony
+- **Back end and data:** Node.js · Express · PostgreSQL · MongoDB · Supabase · SQLite · .NET · PHP / Symfony
 - **Mobile:** Kotlin · Android · AndroidX
 - **Tools:** Git · Docker · GitHub Actions · Linux · Python
 
