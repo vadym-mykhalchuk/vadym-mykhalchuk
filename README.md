@@ -18,6 +18,61 @@ Full-stack & Python automation developer from Rivne, Ukraine. I build web apps w
 | [FitManager](https://github.com/vadym-mykhalchuk/fitmanager) | Fitness club admin system: athletes, bookings, memberships, payments | React 19, Express, TypeScript, SQLite |
 | [Voter Assistant](https://github.com/vadym-mykhalchuk/cvk-assistant) · [demo](https://vadym-mykhalchuk.github.io/cvk-assistant/) | Accessible voter guide: eligibility check, polling station map, checklist | JavaScript, Vite, Leaflet, Chart.js |
 
+## Project previews
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/vadym-mykhalchuk/docparse-api">
+        <img src="https://raw.githubusercontent.com/vadym-mykhalchuk/docparse-api/main/docs/screenshots/demo-ui.png" alt="DocParse API Demo UI" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/vadym-mykhalchuk/docparse-api">DocParse API</a></strong> · <sub>PDF/TXT → JSON, XLSX &amp; CSV</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/vadym-mykhalchuk/job-radar">
+        <img src="https://raw.githubusercontent.com/vadym-mykhalchuk/job-radar/main/docs/screenshots/digest-report.png" alt="Job Radar Digest Report" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/vadym-mykhalchuk/job-radar">Job Radar</a></strong> · <sub>Playwright scraper, dedup &amp; scoring</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/vadym-mykhalchuk/car-rental-system">
+        <img src="https://raw.githubusercontent.com/vadym-mykhalchuk/car-rental-system/main/docs/screenshots/prokat-catalog.png" alt="Car Rental System Catalog" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/vadym-mykhalchuk/car-rental-system">Car Rental System</a></strong> · <sub>.NET 8, React 19, PostgreSQL</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/vadym-mykhalchuk/fitmanager">
+        <img src="https://raw.githubusercontent.com/vadym-mykhalchuk/fitmanager/main/docs/screenshots/dashboard.png" alt="FitManager Dashboard" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/vadym-mykhalchuk/fitmanager">FitManager</a></strong> · <sub>React 19, Express, TypeScript</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/vadym-mykhalchuk/cvk-assistant">
+        <img src="https://raw.githubusercontent.com/vadym-mykhalchuk/cvk-assistant/main/docs/screenshot-home.png" alt="Voter Assistant" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/vadym-mykhalchuk/cvk-assistant">Voter Assistant</a></strong> · <sub>Live GitHub Pages demo</sub>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/vadym-mykhalchuk/nextgoal">
+        <img src="https://raw.githubusercontent.com/vadym-mykhalchuk/nextgoal/master/docs/screenshots/home.png" alt="NextGoal Planner" width="112" />
+        &nbsp;
+        <img src="https://raw.githubusercontent.com/vadym-mykhalchuk/nextgoal/master/docs/screenshots/insights.png" alt="NextGoal Insights" width="112" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/vadym-mykhalchuk/nextgoal">NextGoal</a></strong> · <sub>Kotlin Android (offline-first)</sub>
+    </td>
+  </tr>
+</table>
+
 ## Tech
 
 - **Web:** React · TypeScript · Next.js · Vite · Tailwind CSS
