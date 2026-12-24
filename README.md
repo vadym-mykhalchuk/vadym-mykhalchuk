@@ -19,7 +19,7 @@ A Windows app that translates English speech into Ukrainian, Russian or Polish w
 
 - **About a second** from a spoken word to its translation on a laptop processor, measured on four real conference talks
 - **Two speech models** to choose from, Whisper and Parakeet, and a glossary that keeps terms like *deadlock* from being mistranslated
-- **413 tests**, and an installer that GitHub Actions builds from the source
+- **421 tests**, and an installer that GitHub Actions builds from the source
 
 **[Code and video](https://github.com/vadym-mykhalchuk/subglass)** · **[Download for Windows](https://github.com/vadym-mykhalchuk/subglass/releases/latest)** · Python, PyQt6, ONNX Runtime, CTranslate2
 
