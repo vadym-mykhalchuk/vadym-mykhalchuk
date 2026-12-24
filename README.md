@@ -9,9 +9,11 @@ Full-stack & Python automation developer from Rivne, Ukraine. I build web apps w
 
 ## SubGlass: live subtitles for anything your PC plays
 
+<p>
 <a href="https://github.com/vadym-mykhalchuk/subglass">
   <img src="https://raw.githubusercontent.com/vadym-mykhalchuk/subglass/main/docs/media/demo.gif" alt="An English conference talk with live Ukrainian subtitles. A card explains the highlighted term SSH." width="100%" />
 </a>
+</p>
 
 A Windows app that translates English speech into Ukrainian, Russian or Polish while people are still talking, and explains 2,215 IT terms right in the subtitles. Everything runs on the computer: no cloud, no NVIDIA card.
 
