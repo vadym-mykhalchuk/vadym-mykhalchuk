@@ -102,4 +102,4 @@ A Windows app that translates English speech into Ukrainian, Russian or Polish w
 
 ## Contact
 
-Open to remote junior **Python / AI automation**, **frontend / full-stack**, and **QA automation** roles. Message me via the contacts in my CV.
+Open to remote junior **Python / AI automation**, **frontend / full-stack**, and **QA automation** roles. Message me on [Telegram](https://t.me/JhonFlne) or [LinkedIn](https://www.linkedin.com/in/%D0%B2%D0%B0%D0%B4%D0%B8%D0%BC-%D0%BC%D0%B8%D1%85%D0%B0%D0%BB%D1%8C%D1%87%D1%83%D0%BA-4ba94a454/).
