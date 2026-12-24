@@ -1,13 +1,29 @@
 # Hi, I'm Vadym Mykhalchuk 👋
 
-Full-stack & Python automation developer from Rivne, Ukraine. I build web apps with **React, TypeScript and Next.js**, back ends and automation pipelines with **Python (FastAPI, Playwright), Node.js and PostgreSQL**, and Android apps with **Kotlin**.
+Full-stack & Python automation developer from Rivne, Ukraine. I build web apps with **React, TypeScript and Next.js**, back ends and automation pipelines with **Python (FastAPI, Playwright), Node.js and PostgreSQL**, Android apps with **Kotlin**, and Windows desktop apps that run AI models locally (**PyQt6, Whisper, ONNX Runtime**).
 
 - 💼 Freelance (May–Sep 2026): built a charging-slot booking app for an EV rental business, used by ~100 drivers (client code, private)
 - 🏆 NextGoal: Brain Boost nomination at MetLife Award 2026, 3rd place at Junior EXPO 2026
 - 🎓 Applied mathematics student, Rivne
 - 📜 MongoDB Node.js Developer Path, MongoDB University (Dec 2026)
 
-## Featured projects
+## SubGlass: live subtitles for anything your PC plays
+
+<a href="https://github.com/vadym-mykhalchuk/subglass">
+  <img src="https://raw.githubusercontent.com/vadym-mykhalchuk/subglass/main/docs/media/demo.gif" alt="An English conference talk with live Ukrainian subtitles. A card explains the highlighted term SSH." width="100%" />
+</a>
+
+A Windows app that translates English speech into Ukrainian, Russian or Polish while people are still talking, and explains 2,215 IT terms right in the subtitles. Everything runs on the computer: no cloud, no NVIDIA card.
+
+- **About a second** from a spoken word to its translation on a laptop processor, measured on four real conference talks
+- **Two speech models** to choose from, Whisper and Parakeet, and a glossary that keeps terms like *deadlock* from being mistranslated
+- **413 tests**, and an installer that GitHub Actions builds from the source
+
+**[Code and video](https://github.com/vadym-mykhalchuk/subglass)** · **[Download for Windows](https://github.com/vadym-mykhalchuk/subglass/releases/latest)** · Python, PyQt6, ONNX Runtime, CTranslate2
+
+<sub>Talk in the demo: [Michael Kurth, 36C3](https://media.ccc.de/v/36c3-10884-practical_cache_attacks_from_the_network_and_bad_cat_puns), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)</sub>
+
+## More projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -78,8 +94,9 @@ Full-stack & Python automation developer from Rivne, Ukraine. I build web apps w
 - **Web:** React · TypeScript · Next.js · Vite · Tailwind CSS
 - **Back end and data:** Python · FastAPI · Django · Node.js · Express · PostgreSQL · MongoDB · Supabase · SQLite · .NET · PHP / Symfony
 - **Automation & QA:** Playwright · Pytest · Vitest · Ruff · ESLint · Pydantic
+- **Desktop & local AI:** PyQt6 · Whisper · ONNX Runtime · CTranslate2
 - **Mobile:** Kotlin · Android · AndroidX
-- **Tools:** Git · Docker · GitHub Actions · Linux
+- **Tools:** Git · Docker · GitHub Actions · Linux · PyInstaller · NSIS
 
 ## Contact
 
